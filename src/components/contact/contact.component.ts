@@ -28,7 +28,7 @@ export class ContactComponent {
     if (this.contactForm.invalid) return;
 
     this.isSubmitting = true;
-    this.http.post('https://localhost:5000/api/contact', this.contactForm.value).subscribe({
+    this.http.post('http://localhost:5000/api/contact', this.contactForm.value).subscribe({
       next: () => {
         this.success = true;
         this.contactForm.reset();

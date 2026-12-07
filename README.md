@@ -1,57 +1,38 @@
-# 🚀 Devly Landing Page
+# Devly landing page
 
-A modern, responsive landing page for a tech services company built with **Angular**, **.NET Core (Fake API)**, and **Tailwind CSS**.  
-Designed to attract business clients with a clean UI, smooth UX, and rich frontend interactions.
+A responsive landing page for a made-up tech services company, built with Angular and Tailwind CSS. It is a front-end practice project and pairs with a small .NET API, [Devly.API](https://github.com/amjad-m0/devly.api). The company, its stats, testimonials and client logos are all placeholders.
 
----
+| Desktop | Phone |
+|---|---|
+| ![Hero](screenshots/hero.png) | <img src="screenshots/mobile.png" alt="Phone view" width="260"> |
 
-## 📸 Preview
+![Full page](screenshots/full.png)
 
-![Hero Section](./screenshots/hero.png)
-![Services](./screenshots/services.png)
-![Dark Mode](./screenshots/darkmode.png)
+## Features
 
----
+- Sections: hero, about, capabilities, testimonials, contact form, client logos, footer
+- Navigation with scroll tracking (the current section is highlighted)
+- Light and dark mode toggle
+- Contact form with validation, posting to the .NET API
+- Testimonials loaded from the API, with built-in sample quotes when the API is not running
+- Responsive layout with Tailwind CSS
 
-## ✨ Features
+## Tech stack
 
-- ✅ Animated hero section with video background
-- ✅ Smooth scrolling & scrollspy navigation
-- ✅ Light/Dark mode toggle
-- ✅ Modular components (About, Services, Portfolio, Contact, etc.)
-- ✅ Testimonials & client logos
-- ✅ Contact form (sends email via backend using MailKit)
-- ✅ Responsive and mobile-friendly
-- ✅ Tailwind CSS styling
+Angular 19 (standalone components, server-side rendering with prerendered routes), TypeScript, Tailwind CSS 3, RxJS.
 
----
-
-## 🛠 Tech Stack
-
-| Frontend         | Backend (API وهمي)       |
-|------------------|--------------------------|
-| Angular 17       | ASP.NET Core 8 (API Only)|
-| Tailwind CSS     | MailKit (email sending)  |
-| TypeScript       | CORS Enabled             |
-
----
-
-## 🚀 Getting Started
-
-### 1. Clone the Repo
+## Run it
 
 ```bash
-git clone https://github.com/amjadsafouh/devly-landing.git
+git clone https://github.com/amjad-m0/devly-landing.git
 cd devly-landing
-2. Install Dependencies
-bash
-Copy
-Edit
 npm install
-3. Run Angular App Locally
-bash
-Copy
-Edit
-ng serve
-Open http://localhost:4200 in your browser.
+npm start
+```
 
+Open http://localhost:4200. To use the real API as well, start [Devly.API](https://github.com/amjad-m0/devly.api) on http://localhost:5000 (the URLs are set in `src/services/testimonial.service.ts` and `src/components/contact/contact.component.ts`).
+
+## Notes
+
+- Without the API running, the contact form shows an error message when you submit it.
+- The `*.spec.ts` files are Angular's generated stubs. There are no real tests yet.
